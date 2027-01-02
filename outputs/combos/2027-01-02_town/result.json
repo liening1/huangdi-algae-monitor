@@ -1,0 +1,55 @@
+{
+  "ready": true,
+  "scene_id": "S2B_51RTQ_20270102_0_L2A",
+  "date": "2027-01-02",
+  "cloud": 2.3,
+  "n_scenes": 1,
+  "scene_dates": [
+    "2027-01-02"
+  ],
+  "composite": false,
+  "roi": "huangdi_town",
+  "bbox": [
+    120.4717559,
+    31.386768,
+    120.61064,
+    31.477232
+  ],
+  "data_bbox": [
+    120.4717559,
+    31.386768,
+    120.61064,
+    31.477232
+  ],
+  "water_ha": 171.6,
+  "water_old_ha": 521.6,
+  "water_gain_ha": -350.0,
+  "bloom_ha": 0.54,
+  "bloom_px": 54,
+  "bloom_features": 46,
+  "bloom_ml_ha": 17.51,
+  "bloom_ml_px": 1751,
+  "bloom_ml_features": 493,
+  "ml_enabled": true,
+  "status": "正常",
+  "centroid": [
+    120.53992,
+    31.43663
+  ],
+  "in_boundary_ha": 171.6,
+  "in_boundary_pct": 100.0,
+  "gee_water_ha": 319.1,
+  "gee_bloom_ha": 9.8,
+  "ndci_p50": -0.065,
+  "ndci_p90": -0.001,
+  "ndci_max": 0.297,
+  "fai_p50": -0.0336,
+  "mci_p50": 0.01,
+  "thresholds": {
+    "ndci": 0.1,
+    "fai": 0.005,
+    "mci": 0.005,
+    "jrc": 10
+  },
+  "rev": 0
+}

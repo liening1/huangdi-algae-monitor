@@ -1,0 +1,55 @@
+{
+  "ready": true,
+  "scene_id": "S2B_51RTQ_20270102_0_L2A",
+  "date": "2027-01-02",
+  "cloud": 2.3,
+  "n_scenes": 1,
+  "scene_dates": [
+    "2027-01-02"
+  ],
+  "composite": false,
+  "roi": "5km_buffer",
+  "bbox": [
+    120.4717559,
+    31.386768,
+    120.61064,
+    31.477232
+  ],
+  "data_bbox": [
+    120.4717559,
+    31.386768,
+    120.61064,
+    31.477232
+  ],
+  "water_ha": 319.1,
+  "water_old_ha": 521.6,
+  "water_gain_ha": -202.4,
+  "bloom_ha": 1.07,
+  "bloom_px": 107,
+  "bloom_features": 79,
+  "bloom_ml_ha": 68.21,
+  "bloom_ml_px": 6821,
+  "bloom_ml_features": 1088,
+  "ml_enabled": true,
+  "status": "正常",
+  "centroid": [
+    120.56127,
+    31.42686
+  ],
+  "in_boundary_ha": 133.0,
+  "in_boundary_pct": 41.7,
+  "gee_water_ha": 319.1,
+  "gee_bloom_ha": 9.8,
+  "ndci_p50": -0.071,
+  "ndci_p90": 0.048,
+  "ndci_max": 0.354,
+  "fai_p50": -0.0289,
+  "mci_p50": 0.008,
+  "thresholds": {
+    "ndci": 0.1,
+    "fai": 0.005,
+    "mci": 0.005,
+    "jrc": 10
+  },
+  "rev": 0
+}
